@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Rupesh377/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Rupesh377/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0278-first-bad-version](https://github.com/Rupesh377/LeetCode/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Rupesh377/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rupesh377/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rupesh377/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -530,4 +531,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Rupesh377/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rupesh377/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
